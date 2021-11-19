@@ -1,1 +1,1 @@
-Welcome to the qt wiki!
+Welcome to the c++ wiki!
