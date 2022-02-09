@@ -12,7 +12,8 @@ Removing a submodule is useful when it is no longer required. The steps below ou
 2. Remove the submodule directory from the superproject's .git/modules directory
 
 ```
-    rm -rf .git/modules/path/to/submodule #linux
+    rm -rf .git/modules/path/to/submodule # linux
+    rd /s /q .git/modules/path/to/submodule # windows
 ```
 ```
     Remove-Item -Force -Recurse .git/modules/path/to/submodule #powershell
