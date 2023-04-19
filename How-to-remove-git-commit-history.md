@@ -1,3 +1,5 @@
+# How to remove git commit history
+
 * git checkout --orphan latest_branch
 * git add -A
 * git commit -am "Initial commit message" [#Committing](https://www.linkedin.com/feed/hashtag/committing) the changes
